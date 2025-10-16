@@ -8,6 +8,14 @@ I am actively seeking opportunities to apply my strong technical and analytical 
 
 ---
 
+## 🎓 Key Education
+
+* **Master's in Artificial Intelligence** (2024 - 2026) - USC
+* **Double Degree in Computer Science and Mathematics** (2018 - 2024) - USC
+    * *Average Grade:* Computer Science: 9.06/10 | Mathematics: 9.01/10
+
+---
+
 ## 🚀 Key Areas of Expertise & Projects
 
 Here is a summary of the technologies and areas where I specialize, and what you can find in my repositories:
@@ -22,8 +30,17 @@ Here is a summary of the technologies and areas where I specialize, and what you
 * Dimensional modeling and optimization of **SQL** queries (Advanced).
 
 ### Featured Projects & Awards
+* 🏆 **Ministry of Education Collaboration Grant (2023-2024)**: Awarded for the academic year, supporting the research carried out for the Computer Science Final Degree Project on Deep Learning for medical image classification.
 * 🏆 **HackUDC 2024 - EcoViaggio:** Winner of the Best Open Source Solution (GPUL) Award and the BizAway challenge. Developed a *clustering* and graph analysis algorithm to optimize travel routes, minimizing carbon footprint.
-* 🔬 **CiTIUS Research (Current):** Participation in few-shot classification projects for metagenomic data, achieving improvements over traditional methods.
+
+---
+
+## 🧭 Professional Trajectory & Research Experience (Snapshot)
+
+* **Feb 2025 – Present (CiTIUS):** Research on **Few-Shot Classification** of metagenomic data, achieving **10% F1-score improvement** over traditional methods.
+* **Nov 2023 – Jun 2024 (CiTIUS):** **Deep Learning** research for automatic medical image classification, obtaining **F1-scores above 95%**.
+* **Mar 2024 – May 2024 (Altia):** Data Engineering Training Course; focused on SQL optimization, dimensional modeling, and implementing ETL processes.
+* **Jun 2023 – Sep 2023 (CITMAga):** Developed an automatic result visualization in R for a solving **Differential-Algebraic Equations (DAE)** program.
 
 ---
 
@@ -35,14 +52,6 @@ Here is a summary of the technologies and areas where I specialize, and what you
 | **ML/DL Frameworks** | PyTorch, TensorFlow/Keras, Scikit-learn |
 | **Databases** | SQL |
 | **Version Control & Environment** | Git, Jupyter, Visual Studio Code |
-
----
-
-## 🎓 Key Education
-
-* **Master's in Artificial Intelligence** (2024 - 2026) - USC
-* **Double Degree in Computer Science and Mathematics** (2018 - 2024) - USC
-    * *Average Grade:* Computer Science: 9.06/10 | Mathematics: 9.01/10
 
 ---
 
