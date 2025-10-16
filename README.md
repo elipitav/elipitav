@@ -22,7 +22,7 @@ Here is a summary of the technologies and areas where I specialize, and what you
 
 ### Artificial Intelligence & Deep Learning
 * **Computer Vision:** Automatic classification of medical images (as in my Final Degree Project) and application of deep architectures.
-* **Deep Learning:** Experience with **Few-Shot** models (as in my CiTIUS grant) and advanced techniques for data preprocessing and augmentation.
+* **Deep Learning:** Experience with **Few-Shot** models (as in my CiTIUS grant) and advanced techniques for compositional tabular data preprocessing and augmentation.
 * **ML/DL Stack:** **Python** (Advanced), **PyTorch**, **TensorFlow/Keras**, Scikit-learn.
 
 ### Data Engineering
