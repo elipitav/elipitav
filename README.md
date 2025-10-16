@@ -35,9 +35,9 @@ Here is a summary of the technologies and areas where I specialize, and what you
 
 ---
 
-## 🧭 Professional Trajectory & Research Experience (Snapshot)
+## 🧭 Professional Trajectory & Research Experience
 
-* **Feb 2025 – Present (CiTIUS):** Research on **Few-Shot Classification** of metagenomic data, achieving **10% F1-score improvement** over traditional methods.
+* **Feb 2025 – Present (CiTIUS):** Research on **Few-Shot Classification** of metagenomic data, achieving around **10% F1-score improvement** over traditional methods.
 * **Nov 2023 – Jun 2024 (CiTIUS):** **Deep Learning** research for automatic medical image classification, obtaining **F1-scores above 95%**.
 * **Mar 2024 – May 2024 (Altia):** Data Engineering Training Course; focused on SQL optimization, dimensional modeling, and implementing ETL processes.
 * **Jun 2023 – Sep 2023 (CITMAga):** Developed an automatic result visualization in R for a solving **Differential-Algebraic Equations (DAE)** program.
