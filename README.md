@@ -31,7 +31,7 @@ Here is a summary of the technologies and areas where I specialize, and what you
 
 | Category | Tools/Technologies |
 | :--- | :--- |
-| **Programming Languages** | Python (Advanced), SQL (Advanced), C, R, Java, Matlab |
+| **Programming Languages** | Python (Advanced), SQL, C, R, Java, Matlab |
 | **ML/DL Frameworks** | PyTorch, TensorFlow/Keras, Scikit-learn |
 | **Databases** | SQL |
 | **Version Control & Environment** | Git, Jupyter, Visual Studio Code |
